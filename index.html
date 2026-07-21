@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Breaker Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🔒 Code Breaker Challenge</h1>
+
+    <p>
+        Answer all the riddles to discover the secret code.
+    </p>
+
+    <div id="lock" class="lock">
+        🔒
+    </div>
+
+    <div class="card">
+
+        <h2 id="question"></h2>
+
+        <input
+            type="text"
+            id="answer"
+            placeholder="Type your answer">
+
+        <br>
+
+        <button onclick="checkAnswer()">
+            Check Answer
+        </button>
+
+        <h3 id="message"></h3>
+
+        <h2 id="digit"></h2>
+
+    </div>
+
+    <div class="codeBox">
+
+        <h2>Enter the Secret Code</h2>
+
+        <input maxlength="1" id="c1">
+        <input maxlength="1" id="c2">
+        <input maxlength="1" id="c3">
+        <input maxlength="1" id="c4">
+
+        <br><br>
+
+        <button onclick="unlock()">
+            Unlock
+        </button>
+
+    </div>
+
+    <h1 id="result"></h1>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
